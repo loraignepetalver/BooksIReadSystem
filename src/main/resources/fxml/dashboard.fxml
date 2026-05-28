@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER"
+      spacing="10"
+      xmlns="http://javafx.com/javafx/21"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.example.books.controllers.DashboardController">
+
+    <Label text="BOOKS I ALREADY READ"/>
+
+    <Button text="Add Book"
+            onAction="#openAddBookWindow"/>
+
+    <Button text="View Books"
+            onAction="#openViewBooksWindow"/>
+
+    <ListView fx:id="bookListView"
+              prefHeight="400"
+              prefWidth="500"/>
+
+</VBox>
